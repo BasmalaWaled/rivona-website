@@ -76,16 +76,16 @@ export default function Home() {
           </p>
 
           <div className="contact-details">
-            <a href="mailto:Rivonamedia@gmail.com">
+            <a href="mailto:rivona4media@gmail.com">
               <span>✉</span>
-              RIVONAMEDIA@GMAIL.COM
+              rivona4media@gmail.com
             </a>
 
             <span className="detail-separator">·</span>
 
-            <a href="tel:+201028409979">
+            <a href="tel:+201284099799">
               <span>⌕</span>
-              +20 10 2840 9979
+            01284099799
             </a>
 
             <span className="detail-separator">·</span>
@@ -476,17 +476,17 @@ export default function Home() {
         <div className="contact-content">
           <div className="contact-detail">
             <span>{messages.contact.emailLabel}</span>
-            <a href="mailto:Rivonamedia@gmail.com">RIVONA4MEDIA@GMAIL.COM</a>
+            <a href="mailto:rivona4media@gmail.com">rivona4media@gmail.com</a>
           </div>
           <div className="contact-detail">
             <span>{messages.contact.phoneLabel}</span>
-            <a href="tel:+201028409979">+20 10 2840 9979</a>
+            <a href="tel:+201284099799">+201284099799</a>
           </div>
           <div className="contact-detail">
             <span>{messages.contact.locationLabel}</span>
             <p>{messages.contact.location}</p>
           </div>
-          <a href="mailto:Rivonamedia@gmail.com" className="primary-button contact-button">
+          <a href="mailto:rivona4media@gmail.com" className="primary-button contact-button">
             {messages.contact.action} <span>↗</span>
           </a>
         </div>

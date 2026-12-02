@@ -119,8 +119,9 @@ export const translations = {
   { name: "Shahd Ezzat", role: "COO" },
   { name: "Ali Mostafa", role: "CONTENT CREATOR" },
   { name: "Marwan Saeed", role: "SALES" },
+  { name: "Alyaa Ashraf", role: "SALES" },
    { name: "Mariam Abdallah", role: "VIDEOGRAPHER" },
-   { name: "Alyaa Ashraf", role: "SALES" },
+   
 ],
 
     },
@@ -251,8 +252,8 @@ export const translations = {
         { name: "شهد عزت", role: "مديرة العمليات" },
         { name: "علي مصطفى", role: "صانع محتوى" },
         { name: "مروان سعيد", role: "المبيعات" },
+         { name: "مريم عبدالله", role: "فيديوجرافر" },
          { name: "علياء اشرف", role: "المبيعات" },
-        { name: "مريم عبدالله", role: "فيديوجرافر" },
       ],
     },
     contact: {
