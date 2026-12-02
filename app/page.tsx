@@ -438,28 +438,28 @@ export default function Home() {
 
   </div>
 
-  {/* Team Cards */}
-  <div className="team-grid">
+{/* Team Cards */}
+<div className="team-grid">
 
-    {messages.team.members.slice(0, -1).map((member, index) => (
-      <article className="team-card" key={index}>
+  {messages.team.members.map((member, index) => (
+    <article className="team-card" key={index}>
 
-        <div className="team-image">
+      <div className="team-image">
         <img
-src={`${process.env.NODE_ENV === "production" ? "/rivona-website" : ""}/images/team/member-${index + 1}.jpg`}
-  alt={member.name}
-/>
-        </div>
+          src={`${process.env.NODE_ENV === "production" ? "/rivona-website" : ""}/images/team/member-${index + 1}.jpg`}
+          alt={member.name}
+        />
+      </div>
 
-        <div className="team-info">
-          <span>{member.role}</span>
-          <h2>{member.name}</h2>
-        </div>
+      <div className="team-info">
+        <span>{member.role}</span>
+        <h2>{member.name}</h2>
+      </div>
 
-      </article>
-    ))}
+    </article>
+  ))}
 
-  </div>
+</div>
 
 </section>
 
