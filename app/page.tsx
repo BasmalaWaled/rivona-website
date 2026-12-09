@@ -146,13 +146,9 @@ export default function Home() {
           <div className="about-visual-column">
             <div className="about-image">
   <img
-    src={`${
-      process.env.NODE_ENV === "production"
-        ? "/rivona-website"
-        : ""
-    }/images/about.jpg`}
-    alt="Rivona Media Creative Space"
-  />
+  src="/images/about.jpg"
+  alt="Rivona Media Creative Space"
+/>
 </div>
 
             <div className="image-caption">
@@ -338,7 +334,7 @@ export default function Home() {
     className="portfolio-category"
     onClick={() => setActiveCategory("food")}
   >
-    <img src={`${process.env.NODE_ENV === "production" ? "/rivona-website" : ""}/images/food.jpg`} alt="Food" />
+   <img src="/images/food.jpg" alt="Food" />
     <span>FOOD</span>
   </button>
 
@@ -346,7 +342,7 @@ export default function Home() {
     className="portfolio-category"
     onClick={() => setActiveCategory("hr")}
   >
-    <img src={`${process.env.NODE_ENV === "production" ? "/rivona-website" : ""}/images/Hr.jpg`} alt="HR & Recruitment" />
+  <img src="/images/Hr.jpg" alt="HR & Recruitment" />
     <span>HR & RECRUITMENT</span>
   </button>
 
@@ -354,7 +350,7 @@ export default function Home() {
     className="portfolio-category"
     onClick={() => setActiveCategory("perfumes")}
   >
-    <img src={`${process.env.NODE_ENV === "production" ? "/rivona-website" : ""}/images/PERFUMES.jpg`} alt="Real Estate" />
+  <img src="/images/PERFUMES.jpg" alt="Real Estate" />
     <span>PERFUMES</span>
   </button>
 
@@ -386,14 +382,10 @@ export default function Home() {
   ).map((video) => (
     <div className="portfolio-video-item" key={video}>
       <video controls playsInline preload="metadata">
-        <source
-          src={`${
-            process.env.NODE_ENV === "production"
-              ? "/rivona-website"
-              : ""
-          }/videos/${video}`}
-          type="video/mp4"
-        />
+       <source
+  src={`/videos/${video}`}
+  type="video/mp4"
+/>
       </video>
     </div>
   ))}
@@ -445,10 +437,10 @@ export default function Home() {
     <article className="team-card" key={index}>
 
       <div className="team-image">
-        <img
-          src={`${process.env.NODE_ENV === "production" ? "/rivona-website" : ""}/images/team/member-${index + 1}.jpg`}
-          alt={member.name}
-        />
+       <img
+  src={`/images/team/member-${index + 1}.jpg`}
+  alt={member.name}
+/>Get-Content app/components/Navbar.tsx | Select-Object -Skip 45 -First 20
       </div>
 
       <div className="team-info">
